@@ -16,9 +16,9 @@ export default function Home() {
       <div className="ml-auto flex items-center gap-5 text-[10px] tracking-[.13em]"><a className="hidden sm:block" href="#collection">SEARCH</a><a href="#collection">BAG (0)</a><button className="text-xl md:hidden" aria-label="Open menu">☰</button></div>
     </header>
 
-    <section className="hero-image relative flex min-h-[590px] items-center px-7 py-20 text-[#fffaf3] sm:min-h-[660px] sm:px-14 lg:px-24">
-      <div className="max-w-[570px]"><p className="eyebrow mb-6 text-[#ead3b3]">THE ART OF EVERYDAY ELEGANCE</p><h1 className="serif text-[56px] leading-[.99] sm:text-[76px] lg:text-[88px]">Wear your<br/><em className="font-normal">own</em> kind of<br/>beautiful.</h1><p className="mt-7 max-w-[350px] text-sm leading-7 text-[#514a43]">A considered collection of timeless Pakistani fashion, made for the moments that become memories.</p><a href="#collection" className="mt-9 inline-flex items-center gap-5 border border-[#ead3b3] px-7 py-4 text-[10px] tracking-[.2em] transition hover:bg-[#fffaf3] hover:text-[#292622]">DISCOVER THE COLLECTION <Arrow/></a></div>
-      <div className="absolute bottom-8 right-8 hidden text-right sm:block"><p className="eyebrow text-white/70">VOL. 01 — THE EDIT</p><p className="serif mt-2 text-xl italic">Made to be remembered.</p></div>
+    <section className="hero-image relative flex min-h-[590px] items-center px-7 py-20 text-[#292622] sm:min-h-[660px] sm:px-14 lg:px-24">
+      <div className="max-w-[570px]"><p className="eyebrow mb-6 text-[#a88955]">THE ART OF EVERYDAY ELEGANCE</p><h1 className="serif text-[56px] leading-[.99] sm:text-[76px] lg:text-[88px]">Wear your<br/><em className="font-normal">own</em> kind of<br/>beautiful.</h1><p className="mt-7 max-w-[350px] text-sm leading-7 text-[#514a43]">A considered collection of timeless Pakistani fashion, made for the moments that become memories.</p><a href="#collection" className="mt-9 inline-flex items-center gap-5 border border-[#b89560] px-7 py-4 text-[10px] tracking-[.2em] transition hover:bg-[#d6bd8a] hover:text-[#292622]">DISCOVER THE COLLECTION <Arrow/></a></div>
+      <div className="absolute bottom-8 right-8 hidden text-right sm:block"><p className="eyebrow text-[#514a43]/75">VOL. 01 — THE EDIT</p><p className="serif mt-2 text-xl italic">Made to be remembered.</p></div>
     </section>
 
     <section id="new" className="px-5 py-20 sm:px-10 lg:px-16 lg:py-28">
